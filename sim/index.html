@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Practice CaseDesk · the side effect on the coverage call · concept sample</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=26">
+</head>
+<body>
+<div id="fit">
+  <div id="stage">
+    <div id="bar"></div>
+    <div id="win"><div id="app"></div></div>
+    <div id="hud"></div>
+  </div>
+</div>
+<script src="lines.js?v=26"></script>
+<script src="audio/manifest.js?v=26"></script>
+<script src="img/manifest.js?v=26"></script>
+<script src="vid/manifest.js?v=26"></script>
+<script src="app.js?v=26"></script>
+<script src="kit.js?v=26"></script>
+<script>
+  (function () {
+    var m = new URLSearchParams(location.search).get('mode');
+    var s = document.createElement('script');
+    s.src = m === 'watch' ? 'film.js' : m === 'live' ? 'live.js' : m === 'do' ? 'do.js' : 'sim.js'; s.src += '?v=26';
+    s.async = false;
+    document.body.appendChild(s);
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Design document · The side effect on the coverage call</title>
+<meta name="description" content="The design behind a patient support program onboarding sample: the business problem, the learners, the task analysis, objectives, the curriculum map with Merrill and Gagné, and the assessment blueprint.">
+<link rel="canonical" href="https://zulqarnayen001.github.io/coverage-call/design.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Design document · The side effect on the coverage call">
+<meta property="og:description" content="The design behind a patient support program onboarding sample: problem, learners, task analysis, objectives, curriculum map and assessment blueprint.">
+<meta property="og:url" content="https://zulqarnayen001.github.io/coverage-call/design.html">
+<meta property="og:image" content="https://zulqarnayen001.github.io/coverage-call/assets/img/cover.jpg">
+<meta property="og:image:alt" content="A case manager with a headset smiles as she listens on a call at a home office desk. AI-generated photograph.">
+<meta property="og:locale" content="en_CA">
+<meta name="theme-color" content="#0F5A61">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&amp;family=Fraunces:opsz,wght,SOFT@9..144,400..600,0..100&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the design</a>
+
+<header class="hero">
+  <div class="bar"><div class="in">
+    <a class="back" href="index.html"><span aria-hidden="true">←</span> About this sample</a>
+  </div></div>
+  <div class="cover doc-cover">
+    <div class="in">
+      <p class="eb">Design document</p>
+      <h1>How I designed the lesson</h1>
+      <p class="lead">I did this design work before building any screens. It's based on a practice SOP I wrote for a fictional program. On a real program, I'd check every row with your SMEs, QA and the drug maker's safety contact, and look at real QA call reviews to confirm where the misses happen.</p>
+      <p class="outbox"><b>Terminal objective.</b> On a live coverage call, a new case manager notices any side effect the patient mentions, gets the details while the patient is still on the line, and sends a complete report to drug safety on Day 0, while keeping the patient's privacy and therapy on track.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="sec" id="why" aria-label="The problem and the learners">
+  <div class="two-up">
+    <section aria-labelledby="h-prob">
+      <h2 id="h-prob">The business problem</h2>
+      <p>In Canada, a drug maker must send serious side-effect reports to Health Canada within 15 days. The clock starts the day anyone working for it, including a patient support program it contracts, first hears of the event. That day is Day 0.</p>
+      <p>Case managers spend most of their day on coverage, consent and delivery. A side effect usually comes up in passing on one of those calls, and the patient often says it's nothing. A late or incomplete report is a compliance finding for the drug maker and a patient nobody followed up with.</p>
+    </section>
+    <section aria-labelledby="h-who">
+      <h2 id="h-who">The learners</h2>
+      <p>New case managers in their first weeks on a program, working remotely on calls with a case system open. They come from nursing, pharmacy, insurance and customer service, so some know side effects well and others know coverage well.</p>
+      <p>They already know how to be kind on the phone. What's new is hearing a side effect inside a routine call, and doing the reporting, privacy and coverage steps together without dropping one.</p>
+    </section>
+  </div>
+  <p class="claim"><b>Why this task.</b> Most onboarding covers the reporting form. The miss happens earlier, when the case manager doesn't hear it or decides to call back later. So the lesson practises the moment on the call, in the case screen, with the consequences of each choice.</p>
+</section>
+
+<section class="sec white" id="task" aria-labelledby="h-task">
+  <div class="tbl-wrap">
+    <table class="plan">
+      <caption id="h-task">Task analysis: handling a side effect on a routine call</caption>
+      <thead><tr><th scope="col">Step</th><th scope="col">What a good case manager does</th><th scope="col">The easy miss the lesson practises</th></tr></thead>
+      <tbody><tr><th scope="row"><b>1. Open the call properly</b></th><td data-label="What a good case manager does">Confirm two identifiers, then check who is on the consent form before discussing the case.</td><td data-label="The easy miss the lesson practises">Lisa calls about her father, and she isn't on his consent form.</td></tr><tr><th scope="row"><b>2. Hear it</b></th><td data-label="What a good case manager does">Notice a symptom mentioned in passing, even when the patient waves it off.</td><td data-label="The easy miss the lesson practises">"It's probably nothing, but I had a red patch and a fever."</td></tr><tr><th scope="row"><b>3. Get it in the patient's words</b></th><td data-label="What a good case manager does">Ask when it started, what happened, what she did about it and how she is now, while she's still on the line.</td><td data-label="The easy miss the lesson practises">Moving on to the renewal and planning to call back.</td></tr><tr><th scope="row"><b>4. Capture the four details</b></th><td data-label="What a good case manager does">An identifiable patient, a reporter, the product and the event. Then judge whether it's serious (hospital stay, life-threatening, disability or death).</td><td data-label="The easy miss the lesson practises">Leaving out the reporter, or missing that a hospital stay makes it serious.</td></tr><tr><th scope="row"><b>5. Send it on Day 0</b></th><td data-label="What a good case manager does">Send the report to the drug maker's safety team the day the program first heard of it.</td><td data-label="The easy miss the lesson practises">Saving a draft "to finish after my other calls".</td></tr><tr><th scope="row"><b>6. Close the loop without advising</b></th><td data-label="What a good case manager does">Tell the patient what happens next and book the nurse or doctor follow-up. Dosing questions go to the doctor or the program nurse.</td><td data-label="The easy miss the lesson practises">"It sounds mild, so keep to your usual schedule."</td></tr><tr><th scope="row"><b>7. Keep therapy going</b></th><td data-label="What a good case manager does">When coverage changes, arrange bridging supply so no dose is missed while the new coverage is sorted.</td><td data-label="The easy miss the lesson practises">Putting the case on hold until the province answers.</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" id="objectives" aria-labelledby="h-eo">
+  <div class="tbl-wrap">
+    <table class="plan">
+      <caption id="h-eo">Enabling objectives, where each is taught and how it's assessed</caption>
+      <thead><tr><th scope="col">Objective</th><th scope="col">Where it's taught</th><th scope="col">How it's assessed</th></tr></thead>
+      <tbody><tr><th scope="row"><b>EO1.</b> Verify identity with two identifiers and check consent before discussing a case.</th><td data-label="Where it's taught">Watch steps 2–3; Try steps 3–5</td><td data-label="How it's assessed">Checks 1 and 2 (Gordon and Lisa)</td></tr><tr><th scope="row"><b>EO2.</b> Recognize a possible side effect in a passing remark, including one the patient dismisses.</th><td data-label="Where it's taught">Warm-up; the film's third chapter; Try step 9</td><td data-label="How it's assessed">Check 3 (Victor)</td></tr><tr><th scope="row"><b>EO3.</b> Ask open questions to get the event in the patient's words while she's still on the call.</th><td data-label="Where it's taught">The film's "Let her tell it"; Try steps 9 and 12</td><td data-label="How it's assessed">Checks 3 and 4</td></tr><tr><th scope="row"><b>EO4.</b> Complete a report with the four details and decide whether it's serious.</th><td data-label="Where it's taught">Try steps 10–13; job aid</td><td data-label="How it's assessed">Checks 5 and 6</td></tr><tr><th scope="row"><b>EO5.</b> Send the report on Day 0 and set up follow-up, without giving medical advice.</th><td data-label="Where it's taught">Try steps 13–16; job aid</td><td data-label="How it's assessed">Checks 7 and 8</td></tr><tr><th scope="row"><b>EO6.</b> Tell a product complaint from a safety event, and report a case that is both.</th><td data-label="Where it's taught">In-app concept (Marc); huddle role-plays</td><td data-label="How it's assessed">Not scored; the in-app concept shows what it would report</td></tr><tr><th scope="row"><b>EO7.</b> Keep the patient on therapy when coverage changes.</th><td data-label="Where it's taught">Do call 3; huddle role-play</td><td data-label="How it's assessed">Checks 9 and 10 (Joan)</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec white" id="map" aria-labelledby="h-map">
+  <div class="tbl-wrap">
+    <table class="plan">
+      <caption id="h-map">Curriculum map, with Merrill's First Principles and Gagné's nine events</caption>
+      <thead><tr><th scope="col">Section</th><th scope="col">Merrill</th><th scope="col">Gagné's events</th><th scope="col">Objectives</th><th scope="col">Time</th></tr></thead>
+      <tbody><tr><th scope="row"><b>Before you start</b></th><td data-label="Merrill">Activation</td><td data-label="Gagné's events">Gain attention; inform learners of the objectives; stimulate recall</td><td data-label="Objectives">EO2</td><td class="tgt" data-label="Time">1 min</td></tr><tr><th scope="row"><b>Watch: the film</b></th><td data-label="Merrill">Demonstration</td><td data-label="Gagné's events">Present the content; provide learning guidance</td><td data-label="Objectives">EO1–EO5</td><td class="tgt" data-label="Time">3 min</td></tr><tr><th scope="row"><b>Try it, with Renée</b></th><td data-label="Merrill">Application, coached</td><td data-label="Gagné's events">Elicit performance; provide feedback</td><td data-label="Objectives">EO1–EO5</td><td class="tgt" data-label="Time">4 min</td></tr><tr><th scope="row"><b>On your own: Wednesday morning</b></th><td data-label="Merrill">Application, unguided</td><td data-label="Gagné's events">Assess performance; provide feedback</td><td data-label="Objectives">EO1–EO5, EO7</td><td class="tgt" data-label="Time">4 min</td></tr><tr><th scope="row"><b>On your shift: in-app help, job aid, huddle</b></th><td data-label="Merrill">Integration</td><td data-label="Gagné's events">Enhance retention and transfer</td><td data-label="Objectives">EO2–EO6</td><td class="tgt" data-label="Time">On the job</td></tr></tbody>
+    </table>
+  </div>
+  <p class="claim"><b>One running case.</b> Nadia Haddad appears in the film and the coached practice, so the learner meets the same patient twice before working alone. The scored practice brings three new patients and a family caller, and the in-app concept adds Marc, whose problem looks like a delivery complaint.</p>
+</section>
+
+<section class="sec" id="assess" aria-label="Assessment and design choices">
+  <div class="two-up">
+    <section aria-labelledby="h-blue">
+      <h2 id="h-blue">Assessment blueprint</h2>
+      <ul>
+        <li>Ten checks across three calls, ten points each, scored on the first try.</li>
+        <li>"Show me where" is always there. Using it gives half that step's points, so nobody gets stuck.</li>
+        <li>Four decisions test judgment. Every wrong option is as long and as reasonable as the right one, and the right answer moves around.</li>
+        <li>The pass rule is 80 or more and the Day 0 report sent. A high score with a late report doesn't pass, because Day 0 is the point of the lesson.</li>
+        <li>The end screen shows the score, the badges and the time taken, and what happened to each patient the next morning.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="h-choice">
+      <h2 id="h-choice">Design choices and what I left out</h2>
+      <ul>
+        <li>Consequences instead of "Correct!": a late report shows up as a deviation for the drug maker, and a missed bridge shows Joan's skin flaring.</li>
+        <li>Coaching fades from the film, to Renée beside you, to Renée staying quiet, to a single tip inside the live screen.</li>
+        <li>Nobody speaks on camera. Calls are heard, not seen, so the film follows the case manager and the screen.</li>
+        <li>Left out for a real build: your SOP wording, your platform's screens, a French version and a screen-reader test.</li>
+      </ul>
+    </section>
+  </div>
+  <p class="claim"><b>Where it sits.</b> Week 1 of onboarding, then a short add-on for each new program launch, then the yearly recertification. Each stop reports xAPI statements to the LMS, so leaders see the same measures from a new hire's first week on. The <a href="plan.html">measurement plan</a> lists them.</p>
+</section>
+</main>
+<footer class="foot">
+  <div class="in">
+    <p>Concept sample with fictional data. Not affiliated with Sentrex Health Solutions.</p>
+    <p>Designed by Zulqar Nayen · <a href="mailto:nayensky@gmail.com">nayensky@gmail.com</a> · <a href="https://www.linkedin.com/in/zulqar-nayen-165a7b83">linkedin.com/in/zulqar-nayen-165a7b83</a></p>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
